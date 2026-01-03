@@ -1,0 +1,18 @@
+# XAMPP / PHP specific
+db.opt
+*.sql
+!restaurant_data.sql
+localhost*
+127.0.0.1*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Images
+images/*
+!images/.gitkeep
